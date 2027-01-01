@@ -1,5 +1,5 @@
 # إعدادات لوحة التحكم (Decap CMS)
-# مستودع الموقع على GitHub
+# مستودع الموقع على GitHub (رابط تسجيل الدخول يُضبط تلقائياً في admin/index.html)
 backend:
   name: github
   repo: waelimrankj-dev/clothing-store

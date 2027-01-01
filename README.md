@@ -14,6 +14,15 @@
 - `images/`: الصور
 - `admin/config.yml`: إعدادات لوحة التحكم
 - `js/main.js` و `css/style.css`: كود الموقع
+- `functions/api/`: تسجيل الدخول للوحة التحكم عبر GitHub
+
+## الاستضافة
+الموقع على **Cloudflare Pages**، ويُنشر تلقائياً عند أي تعديل على GitHub.
+في إعدادات المشروع على Cloudflare يجب وجود متغيرين:
+- `GITHUB_CLIENT_ID`
+- `GITHUB_CLIENT_SECRET` (من نوع Secret)
+
+يأتيان من GitHub OAuth App، وفي إعداداته يكون Callback URL: `https://رابط-الموقع/api/callback`
 
 ## تشغيل الموقع على الكمبيوتر للتجربة
 لا يعمل الموقع إذا فُتح ملف `index.html` مباشرة بالضغط عليه. شغّله عبر سيرفر محلي:
