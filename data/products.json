@@ -55,33 +55,6 @@
       "desc": "جاكيت منفوخ مبطّن بكابيشن، أزرار وسحّاب، مناسب للبرد القوي."
     },
     {
-      "oldPrice": 2,
-      "price": 110,
-      "name": "بلوزة بولو",
-      "featured": true,
-      "colors": [
-        {
-          "name": "أبيض"
-        },
-        {
-          "name": "كحلي"
-        },
-        {
-          "name": "أسود"
-        }
-      ],
-      "desc": "",
-      "sizes": [
-        "S",
-        "M",
-        "L",
-        "XL",
-        "2XL"
-      ],
-      "image": "/images/sweater-polo.jpg",
-      "category": "men"
-    },
-    {
       "name": "بلوزة كنزو",
       "category": "men",
       "price": 120,
@@ -143,38 +116,6 @@
       "image": "/images/jacket-sherpa-army.jpg",
       "featured": false,
       "desc": "منتج تجريبي — احذفه من لوحة التحكم."
-    },
-    {
-      "name": "حذاء رياضي (تجريبي)",
-      "category": "shoes",
-      "price": 150,
-      "sizes": [
-        "40",
-        "41",
-        "42",
-        "43",
-        "44"
-      ],
-      "colors": [
-        {
-          "name": "أبيض"
-        },
-        {
-          "name": "أسود"
-        }
-      ],
-      "image": "",
-      "featured": false,
-      "desc": "منتج تجريبي — احذفه من لوحة التحكم."
-    },
-    {
-      "featured": false,
-      "name": "متجر ",
-      "image": "/images/jacket-sherpa-beige.jpg",
-      "category": "men",
-      "price": 11,
-      "oldPrice": 1,
-      "colors": []
     }
   ]
 }
