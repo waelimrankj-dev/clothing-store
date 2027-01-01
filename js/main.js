@@ -90,13 +90,16 @@ function fillStoreInfo() {
 
 // ---------- الأقسام والفلترة ----------
 function renderCategories() {
-  $("categories").innerHTML = CATEGORIES.map(
+  // إظهار الأقسام التي فيها منتجات فقط
+  const used = new Set(PRODUCTS.map((p) => p.category));
+  const cats = CATEGORIES.filter((c) => used.has(c.id));
+  $("categories").innerHTML = cats.map(
     (c) => `<div class="category" data-cat="${c.id}"><span>${c.icon}</span><h3>${c.name}</h3></div>`
   ).join("");
 
   $("filters").innerHTML =
     `<button class="filter active" data-cat="all">الكل</button>` +
-    CATEGORIES.map((c) => `<button class="filter" data-cat="${c.id}">${c.name}</button>`).join("");
+    cats.map((c) => `<button class="filter" data-cat="${c.id}">${c.name}</button>`).join("");
 
   $("categories").addEventListener("click", (e) => {
     const el = e.target.closest(".category");
