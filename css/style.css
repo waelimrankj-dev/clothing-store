@@ -149,3 +149,6 @@ button { font-family: inherit; cursor: pointer; }
   .modal-box { grid-template-columns: 1fr; max-height: 95vh; border-radius: var(--radius) var(--radius) 0 0; }
   .modal-img { min-height: 0; height: 90vw; max-height: 55vh; }
 }
+
+/* إخفاء اسم المحل لحظة التحميل حتى لا يظهر اسم قديم قبل بيانات لوحة التحكم */
+body.loading #storeName, body.loading #heroTitle, body.loading #heroSlogan { visibility: hidden; }

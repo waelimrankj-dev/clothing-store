@@ -244,6 +244,7 @@ async function loadData() {
 loadData()
   .then(() => {
     fillStoreInfo();
+    document.body.classList.remove("loading");
     renderCategories();
     renderFeatured();
     renderProducts();
@@ -251,6 +252,7 @@ loadData()
   })
   .catch((err) => {
     console.error(err);
+    document.body.classList.remove("loading");
     document.querySelector(".hero-inner").insertAdjacentHTML("beforeend",
       `<p style="background:#fff3;padding:10px;border-radius:8px;margin-top:16px">تعذّر تحميل المنتجات. إذا كنت تفتح الملف مباشرة من الكمبيوتر، شغّل الموقع عبر سيرفر محلي (انظر README).</p>`);
   });
