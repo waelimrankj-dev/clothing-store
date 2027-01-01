@@ -1,0 +1,72 @@
+# إعدادات لوحة التحكم (Decap CMS)
+# مستودع الموقع على GitHub
+backend:
+  name: github
+  repo: waelimrankj-dev/clothing-store
+  branch: main
+  commit_messages:
+    update: "تحديث {{slug}}"
+
+# للتجربة على الكمبيوتر فقط (npx decap-server)
+local_backend: true
+
+locale: ar
+
+# مكان حفظ الصور المرفوعة
+media_folder: images
+public_folder: /images
+
+collections:
+  - name: settings
+    label: "⚙️ المتجر"
+    editor: { preview: false }
+    files:
+      - name: products
+        label: "🛍️ المنتجات"
+        file: data/products.json
+        fields:
+          - name: products
+            label: "المنتجات"
+            label_singular: "منتج"
+            widget: list
+            summary: "{{fields.name}} — {{fields.price}}"
+            fields:
+              - { name: name, label: "اسم المنتج", widget: string }
+              - { name: image, label: "الصورة الرئيسية", widget: image, required: false, hint: "يفضّل أن يكون حجم الصورة أقل من 500KB" }
+              - name: category
+                label: "القسم"
+                widget: select
+                options:
+                  - { label: "رجالي", value: men }
+                  - { label: "نسائي", value: women }
+                  - { label: "أطفال", value: kids }
+                  - { label: "أحذية", value: shoes }
+              - { name: price, label: "السعر", widget: number, value_type: int, min: 0 }
+              - { name: oldPrice, label: "السعر قبل الخصم (اختياري)", widget: number, value_type: int, min: 0, required: false, hint: "اتركه فارغاً إذا لا يوجد خصم" }
+              - { name: sizes, label: "المقاسات", widget: list, hint: "اكتبها مفصولة بفاصلة، مثال: S, M, L, XL" }
+              - name: colors
+                label: "الألوان"
+                label_singular: "لون"
+                widget: list
+                summary: "{{fields.name}}"
+                fields:
+                  - { name: name, label: "اسم اللون", widget: string }
+                  - { name: image, label: "صورة هذا اللون (اختياري)", widget: image, required: false }
+              - { name: featured, label: "إظهار في الأكثر طلباً", widget: boolean, default: false }
+              - { name: code, label: "كود المنتج (اختياري)", widget: string, required: false }
+              - { name: desc, label: "الوصف", widget: text, required: false }
+
+      - name: store
+        label: "🏪 معلومات المحل"
+        file: data/store.json
+        fields:
+          - { name: name, label: "اسم المحل", widget: string }
+          - { name: slogan, label: "الشعار", widget: string }
+          - { name: whatsapp, label: "رقم الواتساب", widget: string, pattern: ["^[1-9][0-9]{8,14}$", "صيغة دولية بدون + وبدون صفر في البداية، مثال: 970591234567"] }
+          - { name: currency, label: "العملة", widget: string }
+          - { name: address, label: "العنوان", widget: string }
+          - { name: hours, label: "ساعات الدوام", widget: string }
+          - { name: phone, label: "رقم الهاتف", widget: string }
+          - { name: instagram, label: "رابط إنستغرام", widget: string, required: false }
+          - { name: facebook, label: "رابط فيسبوك", widget: string, required: false }
+          - { name: mapQuery, label: "موقع الخريطة", widget: string, hint: "مثال: Nablus, Palestine أو اسم المحل كما يظهر في خرائط Google" }
