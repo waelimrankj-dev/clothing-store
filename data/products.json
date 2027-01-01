@@ -166,6 +166,15 @@
       "image": "",
       "featured": false,
       "desc": "منتج تجريبي — احذفه من لوحة التحكم."
+    },
+    {
+      "featured": false,
+      "name": "متجر ",
+      "image": "/images/jacket-sherpa-beige.jpg",
+      "category": "men",
+      "price": 11,
+      "oldPrice": 1,
+      "colors": []
     }
   ]
 }
