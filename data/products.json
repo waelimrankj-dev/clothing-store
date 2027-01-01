@@ -55,16 +55,10 @@
       "desc": "جاكيت منفوخ مبطّن بكابيشن، أزرار وسحّاب، مناسب للبرد القوي."
     },
     {
-      "name": "بلوزة بولو",
-      "category": "men",
+      "oldPrice": 2,
       "price": 110,
-      "sizes": [
-        "S",
-        "M",
-        "L",
-        "XL",
-        "2XL"
-      ],
+      "name": "بلوزة بولو",
+      "featured": true,
       "colors": [
         {
           "name": "أبيض"
@@ -76,9 +70,16 @@
           "name": "أسود"
         }
       ],
+      "desc": "",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
       "image": "/images/sweater-polo.jpg",
-      "featured": true,
-      "desc": ""
+      "category": "men"
     },
     {
       "name": "بلوزة كنزو",
