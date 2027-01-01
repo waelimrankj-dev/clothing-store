@@ -1,27 +1,55 @@
 {
   "products": [
     {
+      "oldPrice": 220,
+      "price": 180,
       "name": "جاكيت فرو وجهين",
       "code": "72276B",
-      "category": "men",
-      "price": 180,
-      "oldPrice": 220,
-      "sizes": ["M", "L", "XL", "2XL", "3XL", "4XL", "5XL"],
+      "featured": true,
       "colors": [
-        { "name": "بيج", "image": "/images/jacket-sherpa-beige.jpg" },
-        { "name": "أسود", "image": "/images/jacket-sherpa-black.jpg" },
-        { "name": "زيتي", "image": "/images/jacket-sherpa-army.jpg" }
+        {
+          "name": "بيج",
+          "image": "/images/jacket-sherpa-beige.jpg"
+        },
+        {
+          "name": "أسود",
+          "image": "/images/jacket-sherpa-black.jpg"
+        },
+        {
+          "name": "زيتي",
+          "image": "/images/jacket-sherpa-army.jpg"
+        }
+      ],
+      "desc": "جاكيت شتوي يُلبس على الوجهين: وجه فرو ناعم ووجه قماش مبطّن. دافئ وعملي بقصة عصرية.",
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL",
+        "4XL",
+        "5XL"
       ],
       "image": "/images/jacket-sherpa-beige.jpg",
-      "featured": true,
-      "desc": "جاكيت شتوي يُلبس على الوجهين: وجه فرو ناعم ووجه قماش مبطّن. دافئ وعملي بقصة عصرية."
+      "category": "men"
     },
     {
       "name": "جاكيت شتوي بكابيشن",
       "category": "men",
       "price": 200,
-      "sizes": ["L", "XL", "2XL", "3XL", "4XL", "5XL"],
-      "colors": [{ "name": "أسود" }],
+      "sizes": [
+        "L",
+        "XL",
+        "2XL",
+        "3XL",
+        "4XL",
+        "5XL"
+      ],
+      "colors": [
+        {
+          "name": "أسود"
+        }
+      ],
       "image": "/images/jacket-puffer-black.webp",
       "featured": true,
       "desc": "جاكيت منفوخ مبطّن بكابيشن، أزرار وسحّاب، مناسب للبرد القوي."
@@ -30,39 +58,87 @@
       "name": "بلوزة بولو",
       "category": "men",
       "price": 110,
-      "sizes": ["S", "M", "L", "XL", "2XL"],
-      "colors": [{ "name": "أبيض" }, { "name": "كحلي" }, { "name": "أسود" }],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "colors": [
+        {
+          "name": "أبيض"
+        },
+        {
+          "name": "كحلي"
+        },
+        {
+          "name": "أسود"
+        }
+      ],
       "image": "/images/sweater-polo.jpg",
       "featured": true,
-      "desc": "بلوزة قطنية بتطريز بارز على الصدر، خامة ثقيلة ومريحة."
+      "desc": ""
     },
     {
       "name": "بلوزة كنزو",
       "category": "men",
       "price": 120,
-      "sizes": ["S", "M", "L", "XL", "2XL"],
-      "colors": [{ "name": "رمادي فاتح" }],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "colors": [
+        {
+          "name": "رمادي فاتح"
+        }
+      ],
       "image": "/images/sweater-kenzo.jpg",
       "featured": true,
       "desc": "بلوزة قطن فاخر بتطريز النمر، قصة عادية وستايل لا يتغير."
     },
     {
-      "name": "فستان سهرة طويل (تجريبي)",
-      "category": "women",
-      "price": 220,
       "oldPrice": 280,
-      "sizes": ["S", "M", "L"],
-      "colors": [{ "name": "خمري" }, { "name": "أسود" }],
-      "image": "",
+      "price": 220,
+      "name": "فستان سهرة طويل (تجريبي)",
       "featured": false,
-      "desc": "منتج تجريبي — احذفه من لوحة التحكم."
+      "colors": [
+        {
+          "name": "خمري"
+        },
+        {
+          "name": "أسود"
+        }
+      ],
+      "desc": "منتج تجريبي — احذفه من لوحة التحكم.",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "",
+      "category": "women"
     },
     {
       "name": "طقم أطفال رياضي (تجريبي)",
       "category": "kids",
       "price": 55,
-      "sizes": ["2-3", "4-5", "6-7"],
-      "colors": [{ "name": "أحمر" }, { "name": "رمادي" }],
+      "sizes": [
+        "2-3",
+        "4-5",
+        "6-7"
+      ],
+      "colors": [
+        {
+          "name": "أحمر"
+        },
+        {
+          "name": "رمادي"
+        }
+      ],
       "image": "",
       "featured": false,
       "desc": "منتج تجريبي — احذفه من لوحة التحكم."
@@ -71,8 +147,21 @@
       "name": "حذاء رياضي (تجريبي)",
       "category": "shoes",
       "price": 150,
-      "sizes": ["40", "41", "42", "43", "44"],
-      "colors": [{ "name": "أبيض" }, { "name": "أسود" }],
+      "sizes": [
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "colors": [
+        {
+          "name": "أبيض"
+        },
+        {
+          "name": "أسود"
+        }
+      ],
       "image": "",
       "featured": false,
       "desc": "منتج تجريبي — احذفه من لوحة التحكم."
