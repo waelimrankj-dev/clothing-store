@@ -116,8 +116,9 @@ button { font-family: inherit; cursor: pointer; }
 .modal-box { background: #fff; border-radius: var(--radius); max-width: 820px; width: 100%; max-height: 92vh; overflow-y: auto; display: grid; grid-template-columns: 1fr 1fr; position: relative; animation: pop .25s ease; }
 @keyframes pop { from { transform: scale(.92); opacity: 0; } to { transform: scale(1); opacity: 1; } }
 .modal-close { position: absolute; top: 10px; left: 10px; width: 36px; height: 36px; border-radius: 50%; border: none; background: rgba(255,255,255,.9); font-size: 1.1rem; z-index: 3; box-shadow: var(--shadow); }
-.modal-img { min-height: 300px; background: #f3ede6; }
-.modal-img img { width: 100%; height: 100%; object-fit: contain; }
+.modal-img { min-height: 300px; background: #f3ede6; position: relative; overflow: hidden; }
+/* الصورة مثبّتة داخل إطارها حتى لا تتمدد فوق النص (مشكلة في متصفحات بعض التطبيقات مثل ماسنجر) */
+.modal-img img, .modal-img .placeholder { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
 .modal-body { padding: 24px; }
 .modal-body h3 { font-size: 1.4rem; }
 .modal-body h4 { margin: 16px 0 8px; font-size: 1rem; }
@@ -146,5 +147,5 @@ button { font-family: inherit; cursor: pointer; }
   .contact { grid-template-columns: 1fr; }
   .modal { padding: 0; align-items: flex-end; }
   .modal-box { grid-template-columns: 1fr; max-height: 95vh; border-radius: var(--radius) var(--radius) 0 0; }
-  .modal-img { min-height: 0; aspect-ratio: 1 / 1; }
+  .modal-img { min-height: 0; height: 90vw; max-height: 55vh; }
 }

@@ -37,7 +37,7 @@ function waLink(message) {
 }
 
 function formatPrice(p) {
-  const old = p.oldPrice ? `<del>${p.oldPrice} ${esc(STORE.currency)}</del>` : "";
+  const old = p.oldPrice > p.price ? `<del>${p.oldPrice} ${esc(STORE.currency)}</del>` : "";
   return `${p.price} ${esc(STORE.currency)} ${old}`;
 }
 
